@@ -60,7 +60,9 @@ The study describes an 80:20 patient-level train/test split and five-fold cross-
 
 ## 💻 Code & Resources
 
-### 📥 How to Access
+See [Dataset Structure](#dataset-structure) for the available files and their organization.
+
+## 📥 How to Access
 
 To request access to the UT Spleen dataset, please complete the following form:
 
@@ -68,7 +70,7 @@ To request access to the UT Spleen dataset, please complete the following form:
 
 ## 🏥 Ethical Considerations
 
-The study reports that images were assigned coded identifiers and shared with patient consent.
+The study was approved by the Physical Education and Sport Sciences at the University of Tehran (approval code: **IR.UT.SPORT.REC.1402.127**). Participants provided written informed consent; images were assigned coded identifiers and shared with patient consent.
 
 ## 📜 Usage Policy
 
