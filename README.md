@@ -23,9 +23,10 @@ The UT Spleen dataset comprises 450 ultrasound images. Each image in the dataset
 - **Rich annotations:** Each image has spleen masks and segmented points; the study also reports spleen length measurements.
 - **Expert review:** Two radiologists and four computer engineering master's students annotated images using 3D Slicer; a radiologist verified the labels and measurements.
 
-<img src="images/sample.png" alt="Spleen ultrasound examples with segmentation masks and overlays" width="600">
-
-*Spleen ultrasound images, segmentation masks, and overlays from the study.*
+<p align="center">
+  <img src="images/sample.png" alt="Spleen ultrasound examples with segmentation masks and overlays" width="600"><br>
+  <em>Spleen ultrasound images, segmentation masks, and overlays from the study.</em>
+</p>
 
 ## 📊 Dataset Statistics
 
