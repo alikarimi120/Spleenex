@@ -1,6 +1,6 @@
 
 
-# UT Spleen Dataset
+# 📊 Access to the UT Spleen Dataset
 
 The UT Spleen dataset comprises 450 ultrasound images. Each image in the dataset includes the following files:
 
@@ -10,7 +10,20 @@ The UT Spleen dataset comprises 450 ultrasound images. Each image in the dataset
 - Label PNG file: PNG format of the labeled ultrasound image. 
 - Segmented points TXT file: Text file containing segmented points for each image.
 
-## Dataset Details
+## 📋 Dataset Specification
+
+- **Task:** Spleen ultrasound segmentation and length measurement
+- **Ultrasound systems:** Philips Affinity 70 and Supersonic Aixplorer
+
+## 🔬 Dataset Features
+
+Images have corresponding spleen masks and segmentation points. The paper reports that two radiologists and four computer engineering master's students annotated the images using 3D Slicer; a radiologist verified the labels and length measurements.
+
+![Spleen ultrasound examples with segmentation masks and overlays](images/sample.png)
+
+*Spleen ultrasound images, segmentation masks, and overlays from the study.*
+
+## 📊 Dataset Statistics
 
 
 - Total images: 450
@@ -19,13 +32,7 @@ The UT Spleen dataset comprises 450 ultrasound images. Each image in the dataset
 - Local files: 450 DICOM images, 450 PNG images, and 450 each of PNG masks, NRRD masks, and TXT segmentation files
 - Ultrasound systems: Philips Affinity 70 and Supersonic Aixplorer
 
-<br/>
-<p align="center">
-    <img src="images/spleen_sample.png" width = 1284px height = 361px><br/>
-	Figure 1. UT Spleen Dataset
-</p>
-
-## Dataset Structure
+### Dataset Structure
 
 Below is a overview of the UT Spleen dataset.
 
@@ -45,17 +52,23 @@ spleenex/
 
 The CSV indexes image and mask paths and patient codes. Numbered directories group each image record and its corresponding masks and segmentation points.
 
-## Annotation and Study Evaluation
+### Annotation and Study Evaluation
 
 The paper reports that two radiologists and four computer engineering master's students segmented the spleen using 3D Slicer and measured spleen length; a radiologist verified the labels and measurements. Images were assigned coded identifiers and shared with patient consent.
 
 The study describes an 80:20 patient-level train/test split and five-fold cross-validation. Its proposed segmentation method reports mean Dice of 96.82%, mean IoU of 94.17%, and mean percentage length error of 3.64%. The local files are not organized into the paper's train/test splits.
 
-## 📥 How to Access
+## 💻 Code & Resources
+
+### 📥 How to Access
 
 To request access to the UT Spleen dataset, please complete the following form:
 
 **🔗 [Access Request Form via Google Forms](https://forms.gle/iCbGzxiCwW9oyNMcA)**
+
+## 🏥 Ethical Considerations
+
+The study reports that images were assigned coded identifiers and shared with patient consent.
 
 ## 📜 Usage Policy
 
@@ -71,7 +84,17 @@ By accessing the dataset, you agree to:
 
 ✅ Protect patient privacy and **not attempt to re-identify individuals**
 
-## Citation
+## 📧 Official Contact
+
+**Ali Karimi**
+
+School of Electrical and Computer Engineering, College of Engineering, University of Tehran, Tehran, Iran
+
+- 📧 **Email:** [aliiikarimi@ut.ac.ir](mailto:aliiikarimi@ut.ac.ir), [alikarimi120@gmail.com](mailto:alikarimi120@gmail.com)
+- 🐙 **GitHub:** [@alikarimi120](https://github.com/alikarimi120)
+- 💼 **LinkedIn:** [alikarimi120](https://www.linkedin.com/in/alikarimi120/)
+
+## 📚 Citation
 
 If you use this dataset in your research, please cite the following paper:
 
@@ -88,16 +111,6 @@ If you use this dataset in your research, please cite the following paper:
 }
 ```
 
-## Contact
-
-**Ali Karimi**
-
-School of Electrical and Computer Engineering, College of Engineering, University of Tehran, Tehran, Iran
-
-- 📧 **Email:** [aliiikarimi@ut.ac.ir](mailto:aliiikarimi@ut.ac.ir), [alikarimi120@gmail.com](mailto:alikarimi120@gmail.com)
-- 🐙 **GitHub:** [@alikarimi120](https://github.com/alikarimi120)
-- 💼 **LinkedIn:** [alikarimi120](https://www.linkedin.com/in/alikarimi120/)
-
-## License
+## 📄 License
 
 Academic use is permitted. For commercial use, please contact us for permission.
