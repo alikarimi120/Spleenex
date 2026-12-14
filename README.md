@@ -13,13 +13,17 @@ The UT Spleen dataset comprises 450 ultrasound images. Each image in the dataset
 ## 📋 Dataset Specification
 
 - **Task:** Spleen ultrasound segmentation and length measurement
+- **Imaging modality:** Ultrasound
 - **Ultrasound systems:** Philips Affinity 70 and Supersonic Aixplorer
+- **Formats:** DICOM and PNG images; NRRD and PNG masks; TXT segmentation points
 
 ## 🔬 Dataset Features
 
-Images have corresponding spleen masks and segmentation points. The paper reports that two radiologists and four computer engineering master's students annotated the images using 3D Slicer; a radiologist verified the labels and length measurements.
+- **Multiple devices:** Images were acquired using two ultrasound systems.
+- **Rich annotations:** Each image has spleen masks and segmented points; the study also reports spleen length measurements.
+- **Expert review:** Two radiologists and four computer engineering master's students annotated images using 3D Slicer; a radiologist verified the labels and measurements.
 
-![Spleen ultrasound examples with segmentation masks and overlays](images/sample.png)
+<img src="images/sample.png" alt="Spleen ultrasound examples with segmentation masks and overlays" width="600">
 
 *Spleen ultrasound images, segmentation masks, and overlays from the study.*
 
@@ -30,11 +34,8 @@ Images have corresponding spleen masks and segmentation points. The paper report
 - Total patients: 450
 - The local records CSV contains 450 records; its patient-code column has 438 distinct nonempty values.
 - Local files: 450 DICOM images, 450 PNG images, and 450 each of PNG masks, NRRD masks, and TXT segmentation files
-- Ultrasound systems: Philips Affinity 70 and Supersonic Aixplorer
 
-### Dataset Structure
-
-Below is a overview of the UT Spleen dataset.
+## 🗂️ Dataset Structure
 
 ```bash
 spleenex/
@@ -50,17 +51,13 @@ spleenex/
     └── ...
 ```
 
-The CSV indexes image and mask paths and patient codes. Numbered directories group each image record and its corresponding masks and segmentation points.
-
-### Annotation and Study Evaluation
-
-The paper reports that two radiologists and four computer engineering master's students segmented the spleen using 3D Slicer and measured spleen length; a radiologist verified the labels and measurements. Images were assigned coded identifiers and shared with patient consent.
-
-The study describes an 80:20 patient-level train/test split and five-fold cross-validation. Its proposed segmentation method reports mean Dice of 96.82%, mean IoU of 94.17%, and mean percentage length error of 3.64%. The local files are not organized into the paper's train/test splits.
-
 ## 💻 Code & Resources
 
-See [Dataset Structure](#dataset-structure) for the available files and their organization.
+Sample codes, experimental results, and pre-trained models are described as available in this repository:
+
+**🔗 [Spleenex repository](https://github.com/alikarimi120/Spleenex)**
+
+The study describes an 80:20 patient-level train/test split and five-fold cross-validation. Its proposed segmentation method reports mean Dice of 96.82%, mean IoU of 94.17%, and mean percentage length error of 3.64%. The local files are not organized into the paper's train/test splits.
 
 ## 📥 How to Access
 
